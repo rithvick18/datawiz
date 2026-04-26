@@ -1,0 +1,5 @@
+{
+  "name": "Datawiz",
+  "description": "An enterprise-grade AI Business Intelligence dashboard generator. Instantly create complex, interactive dashboards with KPI cards, charts, and data breakdowns using Gemini 2.5.",
+  "requestFramePermissions": []
+}
