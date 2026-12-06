@@ -45,7 +45,7 @@
 
 3. **Configure environment variables**
    
-   Create a `.env.local` file in the root directory:
+   Copy `.env.example` to `.env.local` in the root directory and replace the placeholders for your provider.
    ```env
    GEMINI_API_KEY=your_gemini_api_key_here
    MISTRAL_API_KEY=your_mistral_api_key_here
